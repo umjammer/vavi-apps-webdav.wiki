@@ -1,13 +1,13 @@
-## Running Locally
+# Running Locally
 
 Make sure you have Java and Maven installed.  Also, install the [Heroku CLI](https://cli.heroku.com/).
 
- * spring boot https self signed certificate
+## spring boot https self signed certificate
 
     * https://www.baeldung.com/spring-boot-https-self-signed-certificate
     * https://github.com/umjammer/vavi-apps-webdav/blob/github/src/main/resources/application-test.properties
 
- * environment variables
+## environment variables
 
 ```sh
 $ vi .env
@@ -36,7 +36,7 @@ SPRING_PROFILES_ACTIVE=test
 ⚠️ currently box webapp cannot have redirect url multiple. if you want to run box api locally, you should modify
 the redirect url to `${BOX_REDIRECT_URL}` before you run this app at the box developer console (https://app.box.com/developers/console/app/999999/configuration).
 
- * database
+## database
 
 any kind of rdbms is ok. set `JDBC_DATABASE_URL`, `JDBC_USER_NAME`, `JDBC_PASSWORD` in `.env`.
 and run ddl like below before you run this app.
@@ -52,7 +52,7 @@ INSERT INTO credential VALUES ('dropbox:your_account@dropbox.com', NULL);
  :
 ```
 
- * run
+## run
 
 ```sh
 $ git clone https://github.com/heroku/your-heroku-app.git
