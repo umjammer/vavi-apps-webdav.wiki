@@ -4,8 +4,8 @@ Make sure you have Java and Maven installed.  Also, install the [Heroku CLI](htt
 
 ## spring boot https self signed certificate
 
-    * https://www.baeldung.com/spring-boot-https-self-signed-certificate
-    * https://github.com/umjammer/vavi-apps-webdav/blob/github/src/main/resources/application-test.properties
+  * https://www.baeldung.com/spring-boot-https-self-signed-certificate
+  * https://github.com/umjammer/vavi-apps-webdav/blob/github/src/main/resources/application-test.properties
 
 ## environment variables
 
